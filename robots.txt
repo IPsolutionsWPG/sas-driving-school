@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sas-driving-school.vercel.app/sitemap.xml
