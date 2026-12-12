@@ -1,6 +1,12 @@
 {
   "redirects": [
     {
+      "source": "/:path*",
+      "destination": "https://www.sasdrivingschool.com/:path*",
+      "permanent": true,
+      "has": [{"type": "host", "value": "sas-driving-school.vercel.app"}]
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
